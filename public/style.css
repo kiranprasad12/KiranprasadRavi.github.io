@@ -1201,3 +1201,10 @@ html.has-grid-layer body::before { display: none; }
   .pw-key { font-size: .8rem; gap: 1px 12px; }
   .drive-note { font-size: .8rem; line-height: 1.45; }
 }
+
+/* ---------- Justified paragraphs ---------- */
+/* Running text only. Labels, tool tags, the typed line and the large number stay as they are.
+   Hyphenation follows the page language and keeps the gaps between words small. */
+main p:not(.typed):not(.tags):not(.role):not(.kind):not(.big):not(.status):not(.drive-hint):not(.th-read) {
+  text-align: justify; -webkit-hyphens: auto; hyphens: auto;
+}
